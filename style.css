@@ -191,3 +191,85 @@ header nav {
     from { clip-path: circle(0% at 70% 50%); }
     to   { clip-path: circle(100% at 70% 50%); }
 }
+@media (max-width: 768px) {
+
+    :root {
+        --w-image: 100%;
+        --calculate: 1;
+    }
+
+    body {
+        overflow-y: auto;
+        font-size: 14px;
+    }
+
+    header {
+        grid-template-columns: 60px 1fr;
+        grid-template-rows: 60px;
+    }
+
+    header nav {
+        display: none; 
+    }
+
+    header .logo img {
+        width: 60px;
+    }
+
+    .carousel {
+        margin-top: -60px;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .carousel .list .item {
+        position: relative;
+    }
+
+    .carousel .list .item .image {
+        position: relative;
+        width: 100%;
+        height: auto;
+        left: 0;
+        padding: 20px;
+    }
+
+    .carousel .list .item .image img {
+        max-width: 280px;
+        margin: 0 auto 15px;
+        display: block;
+    }
+
+    .carousel .list .item .image figcaption {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+
+    .carousel .list .item .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .carousel .list .item .main-content .content {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .carousel .list .item .main-content .content h2 {
+        font-size: 2.2rem;
+    }
+
+    .carousel .list .item .main-content .content .price {
+        font-size: 1.6rem;
+    }
+
+    .carousel .list .item .main-content .content .addtocart {
+        width: 100%;
+        max-width: 250px;
+    }
+    .arrows {
+        position: relative;
+        width: 100%;
+        justify-content: center;
+        margin-top: 20px;
+    }
+}
